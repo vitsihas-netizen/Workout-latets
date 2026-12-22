@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Workout Logger</string>
+    <string name="notification_channel_live_name">Live Workout &amp; Rest Timer</string>
+    <string name="notification_channel_live_desc">Shows your active workout progress and live rest countdown on the lock screen and status bar.</string>
+    <string name="notification_channel_rest_done_name">Rest Timer Complete</string>
+    <string name="notification_channel_rest_done_desc">Alerts you when your rest period finishes so you can start your next set.</string>
+    <string name="notification_action_add_30s">+30s</string>
+    <string name="notification_action_skip_rest">Skip Rest</string>
+    <string name="notification_action_hide_live">Hide</string>
+    <string name="notification_action_edit_log">Edit &amp; Log</string>
+    <string name="notification_action_next_ex">Next Ex</string>
+    <string name="notification_action_save_workout">Save Workout</string>
+    <string name="notification_action_log_next">✓ Log Next</string>
+    <string name="notification_action_log_set">✓ LOG SET</string>
+    <string name="notification_action_sub_15s">-15s</string>
+    <string name="notification_action_add_warmup">+ Warm-up</string>
+    <string name="notification_remote_input_label">Weight × Reps (e.g. 100x8 or 9)</string>
+</resources>
